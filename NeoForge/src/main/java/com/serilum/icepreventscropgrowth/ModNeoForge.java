@@ -1,7 +1,7 @@
 package com.serilum.icepreventscropgrowth;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.icepreventscropgrowth.neoforge.events.NeoForgeCropEvent;
 import com.serilum.icepreventscropgrowth.util.Reference;
 import net.neoforged.neoforge.common.NeoForge;

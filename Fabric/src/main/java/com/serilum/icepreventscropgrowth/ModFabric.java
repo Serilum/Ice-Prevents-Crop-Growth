@@ -1,8 +1,8 @@
 package com.serilum.icepreventscropgrowth;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectiveCropEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectiveCropEvents;
 import com.serilum.icepreventscropgrowth.events.CropEvent;
 import com.serilum.icepreventscropgrowth.util.Reference;
 import net.fabricmc.api.ModInitializer;
